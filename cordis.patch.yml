@@ -1,0 +1,8 @@
+# 随包分发的 patch：装进 profile 的 boot graph。
+#
+# 和 dsh-bloom-theme 自己的 patch 是同一套写法：只把自己 insert 进去，
+# 不禁用任何别的插件 —— 真正的「手机端关闭 Bloom」发生在浏览器半侧
+# （client.js），所以桌面端一行都不受影响。
+- insert:
+    - id: bloom-mobile-off
+      name: "dsh-bloom-mobile-off"

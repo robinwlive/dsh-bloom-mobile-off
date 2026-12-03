@@ -1,0 +1,50 @@
+{
+  "name": "dsh-bloom-mobile-off",
+  "version": "0.1.0",
+  "description": "手机上自动关掉 dsh-bloom-theme 皮肤。DSH 窄屏左侧栏是 absolute 抽屉，Bloom 的玻璃规则会把它的定位和底色改掉，列表于是压在聊天正文上、点不动也滑不动。",
+  "type": "module",
+  "license": "MIT",
+  "author": "robinwlive",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/robinwlive/dsh-bloom-mobile-off.git"
+  },
+  "homepage": "https://github.com/robinwlive/dsh-bloom-mobile-off#readme",
+  "bugs": {
+    "url": "https://github.com/robinwlive/dsh-bloom-mobile-off/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "bloom-theme",
+    "mobile"
+  ],
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
