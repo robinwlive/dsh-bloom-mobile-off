@@ -101,3 +101,15 @@ localStorage.removeItem('dsh-bloom-mobile-off')    // 恢复默认（手机上�
 ## 许可证
 
 MIT
+
+## 备选：不装插件，直接给已安装的 Bloom 打补丁
+
+如果你更想保留 Bloom 本身、只修抽屉模式，可以用仓库里的补丁脚本（幂等，改完会自动备份并做语法检查）：
+
+```bash
+node scripts/patch-bloom-drawer-exception.mjs
+# 或指定别的 profile：
+node scripts/patch-bloom-drawer-exception.mjs ~/.dsh/profiles/xxx/node_modules/dsh-bloom-theme
+```
+
+它做的事和插件里的 `src/client.ts` 等价，但只加一段 `[data-sidebar-drawer]` 作用域的 CSS，桌面端不受影响。Bloom 每次升级会整包覆盖，升级后重跑一次即可。
