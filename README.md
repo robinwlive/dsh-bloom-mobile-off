@@ -94,6 +94,10 @@ localStorage.removeItem('dsh-bloom-mobile-off')    // 恢复默认（手机上�
 - 判定在页面加载时做一次；桌面浏览器把窗口拖到 <768px 不会触发（那是桌面，Bloom 正常）。
 - 只在 DSH Desktop `0.2.3-alpha.2` + `dsh-bloom-theme` `0.30.1`/`0.30.4` 上验证过；宿主若改了 drawer 断点或 Bloom 改了标记命名，判定条件可能要跟着调。
 
+## 相关上游 issue
+
+- [webkubor/dsh-bloom-theme#161](https://github.com/webkubor/dsh-bloom-theme/issues/161) — 手机端抽屉丢失 absolute 定位与不透明底色（本插件规避的就是这个问题）。
+
 ## 许可证
 
 MIT
